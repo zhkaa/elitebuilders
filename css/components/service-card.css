@@ -1,0 +1,53 @@
+.service-card {
+  --notch-size: 5.125rem;
+  --notch-radius: 0.75rem;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 30rem;
+  padding: 2.25rem 1.625rem 2.6875rem;
+  background: var(--panel);
+  border-radius: var(--radius);
+  transition: background-color 0.3s;
+}
+
+.service-card--accent {
+  background: var(--orange);
+}
+
+@media (hover: hover) {
+  .services__grid:hover .service-card:not(:hover) {
+    background: var(--panel);
+  }
+
+  .services__grid .service-card:hover {
+    background: var(--orange);
+  }
+}
+
+.service-card__icon {
+  width: auto;
+  height: 8rem;
+  align-self: flex-start;
+}
+
+.service-card__title {
+  margin-top: 1.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 2.125rem;
+}
+
+.service-card__text {
+  max-width: 22.5rem;
+  margin: 1.375rem 0 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6875rem;
+  color: var(--gray-dark);
+}
+
+.service-card .text-link {
+  align-self: flex-start;
+  margin-top: auto;
+}

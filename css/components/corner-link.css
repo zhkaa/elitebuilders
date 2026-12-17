@@ -1,0 +1,64 @@
+/* Square arrow button that sits in the notch of a card */
+.corner-link {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 4.375rem;
+  height: 4.375rem;
+  color: var(--white);
+  background: var(--black);
+  border-radius: 0.65rem;
+  transition: background-color 0.25s;
+}
+
+.corner-link__icon {
+  width: 2.35rem;
+  height: 2.35rem;
+  transition: transform 0.3s var(--ease);
+}
+
+.corner-link:hover {
+  background: var(--orange);
+}
+
+.corner-link:hover .corner-link__icon {
+  transform: rotate(45deg);
+}
+
+.corner-link--small {
+  width: 2.875rem;
+  height: 2.875rem;
+  background: var(--orange);
+}
+
+.corner-link--small:hover {
+  color: var(--black);
+  background: var(--white);
+}
+
+.corner-link--large {
+  width: 8.375rem;
+  height: 8.375rem;
+  border-radius: 1.25rem;
+}
+
+.corner-link--large .corner-link__icon {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+@media (max-width: 600px) {
+  .corner-link--large {
+    width: 5.25rem;
+    height: 5.25rem;
+    border-radius: 1rem;
+  }
+
+  .corner-link--large .corner-link__icon {
+    width: 3rem;
+    height: 3rem;
+  }
+}

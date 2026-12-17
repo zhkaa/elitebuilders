@@ -1,0 +1,52 @@
+.button {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  height: 3.25rem;
+  padding-inline: 2.0938rem;
+  line-height: 1.25rem;
+  color: var(--white);
+  white-space: nowrap;
+  background: var(--black);
+  border-radius: 6.1875rem;
+  transition: background-color 0.25s, transform 0.2s var(--ease);
+}
+
+.button:hover {
+  background: var(--orange);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button--large {
+  height: 3.75rem;
+  padding-inline: 2.3438rem;
+}
+
+.button--small {
+  height: 2.375rem;
+  padding-inline: 2.125rem;
+  font-size: 0.875rem;
+}
+
+.button__icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  transition: transform 0.25s var(--ease);
+}
+
+.button:hover .button__icon {
+  transform: translate(0.125rem, -0.125rem);
+}
+
+.text-link {
+  line-height: 1.25rem;
+  text-underline-offset: 0.3125rem;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}

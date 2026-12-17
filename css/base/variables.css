@@ -1,0 +1,23 @@
+:root {
+  /* Colors */
+  --orange: #f9773b;
+  --black: #000000;
+  --white: #ffffff;
+  --panel: #f5f5f5;
+  --card-dark: #111111;
+  --gray: #696969;
+  --gray-dark: #272727;
+  --gray-light: #d9d9d9;
+
+  /* Fonts */
+  --font-main: "Inter", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+
+  /* Sizes */
+  --container: 83.25rem;
+  --gutter: clamp(1.25rem, 3.75vw, 3.375rem);
+  --section-gap: clamp(5rem, 11.12vw, 10rem);
+  --radius: 2rem;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}

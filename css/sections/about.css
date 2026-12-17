@@ -1,0 +1,36 @@
+.about {
+  --notch-size: 5.125rem;
+  --notch-radius: 1rem;
+
+  position: relative;
+  min-height: 26.25rem;
+  padding: 5.9375rem 2rem;
+  background: var(--panel);
+  border-radius: var(--radius);
+}
+
+.about .notch--top-left {
+  --notch-height: 3.75rem;
+}
+
+.about__label {
+  position: absolute;
+  top: 1.0625rem;
+  left: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--orange);
+}
+
+.about__text {
+  font-size: clamp(1.375rem, 2.64vw, 2.375rem);
+  line-height: 1.5;
+  text-indent: 1.82em;
+}
+
+@media (max-width: 900px) {
+  .about {
+    min-height: 0;
+    padding: 5rem 1.5rem 6.25rem;
+  }
+}

@@ -1,0 +1,131 @@
+.accordion {
+  display: grid;
+  gap: 2rem;
+}
+
+.accordion__item {
+  position: relative;
+  background: var(--panel);
+  border-radius: var(--radius);
+  transition: background-color 0.3s;
+}
+
+.accordion__item.is-open {
+  background: var(--orange);
+}
+
+.accordion__title {
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 2rem;
+}
+
+.accordion__button {
+  display: block;
+  width: 100%;
+  min-height: 6.5rem;
+  padding: 2.25rem 5.125rem 2.25rem 2rem;
+  line-height: inherit;
+  text-align: left;
+  letter-spacing: inherit;
+  border-radius: var(--radius);
+}
+
+/* Cut around the plus button, open to the right edge of the card */
+.accordion__button::before {
+  content: "";
+  position: absolute;
+  top: 1.625rem;
+  right: -0.5px;
+  width: 4.8438rem;
+  height: 3.25rem;
+  background: url("../../assets/images/accordion-cut.svg") 0 0 / 100% 100% no-repeat;
+}
+
+.accordion__icon {
+  position: absolute;
+  top: 2.0625rem;
+  right: 2rem;
+  display: grid;
+  place-items: center;
+  width: 2.375rem;
+  height: 2.375rem;
+  color: var(--white);
+  background: var(--black);
+  border-radius: 0.5rem;
+}
+
+.accordion__plus {
+  width: 2rem;
+  height: 2rem;
+  transition: transform 0.3s var(--ease);
+}
+
+.is-open .accordion__plus {
+  transform: rotate(45deg) scale(1.3);
+}
+
+.accordion__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s var(--ease), margin 0.35s var(--ease);
+}
+
+.is-open .accordion__body {
+  margin-top: -1rem;
+  grid-template-rows: 1fr;
+}
+
+.accordion__content {
+  overflow: hidden;
+  visibility: hidden;
+  transition: visibility 0.35s;
+}
+
+.is-open .accordion__content {
+  visibility: visible;
+}
+
+.accordion__text {
+  max-width: 38.3125rem;
+  padding: 0 2rem 3.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6875rem;
+  color: var(--gray-dark);
+}
+
+@media (max-width: 1240px) {
+  .accordion__title {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+  }
+
+  .accordion__button {
+    padding-block: 2.375rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .accordion {
+    gap: 1rem;
+  }
+
+  .accordion__title {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+  }
+
+  .accordion__button {
+    padding: 1.75rem 5.5rem 1.75rem 1.5rem;
+  }
+
+  .is-open .accordion__body {
+    margin-top: -0.5rem;
+  }
+
+  .accordion__text {
+    padding: 0 1.5rem 2rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}

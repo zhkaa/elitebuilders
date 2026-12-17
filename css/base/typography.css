@@ -1,0 +1,18 @@
+body {
+  overflow-x: clip;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0188rem;
+  color: var(--black);
+  background: var(--white);
+}
+
+.title {
+  max-width: 39rem;
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 3.34vw, 3rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
